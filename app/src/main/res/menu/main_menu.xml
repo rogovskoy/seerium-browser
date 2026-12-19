@@ -1,0 +1,10 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/menuNewTab" android:title="Новая вкладка" />
+    <item android:id="@+id/menuBack" android:title="Назад" />
+    <item android:id="@+id/menuForward" android:title="Вперёд" />
+    <item android:id="@+id/menuRefresh" android:title="Обновить" />
+    <item android:id="@+id/menuHome" android:title="Домой" />
+    <item android:id="@+id/menuIncognito" android:checkable="true" android:title="Инкогнито" />
+    <item android:id="@+id/menuAdblock" android:checkable="true" android:title="AdBlock" />
+    <item android:id="@+id/menuAlwaysListen" android:checkable="true" android:title="Постоянное прослушивание Марата" />
+</menu>
